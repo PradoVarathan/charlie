@@ -1,0 +1,12 @@
+{
+  "name": "charlie",
+  "description": "Charlie — voice-driven code review for Claude Code: chunked diff walkthroughs you approve, flag, or question by voice.",
+  "owner": { "name": "Pradeep Varathan Pugalenthi" },
+  "plugins": [
+    {
+      "name": "charlie",
+      "source": "./plugins/charlie",
+      "description": "Voice-driven code review: chunk-by-chunk diff walkthroughs with spoken explanations and verdicts, then fix the flags in-session."
+    }
+  ]
+}

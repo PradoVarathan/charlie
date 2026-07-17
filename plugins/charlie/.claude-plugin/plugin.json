@@ -1,0 +1,8 @@
+{
+  "name": "charlie",
+  "version": "0.1.0",
+  "description": "Voice-driven code review: /charlie:review walks you through your diff chunk by chunk — Charlie explains each aloud, you approve/flag/question by voice, and Claude fixes the flags.",
+  "author": { "name": "Pradeep Varathan Pugalenthi" },
+  "homepage": "https://pradovarathan.github.io/charlie-site/",
+  "repository": "https://github.com/PradoVarathan/charlie"
+}
