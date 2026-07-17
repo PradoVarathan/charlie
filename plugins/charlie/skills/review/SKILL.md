@@ -15,10 +15,11 @@ needs a real terminal (raw-mode keys) and a microphone. Your job is to prepare
 the review, hand the command to the user, and then act on the report Charlie
 writes.
 
-1. **Scope the review.** If `$0` was given, the review is against that git ref;
-   otherwise it covers uncommitted changes. Run `git diff --stat` (with
-   `$0...` if a ref was given) to confirm there is something to review. If the
-   tree is clean, say so and stop.
+1. **Scope the review.** The base-ref argument is "$0" — if that is empty, the
+   review covers uncommitted changes; otherwise it is against that git ref.
+   Run `git diff --stat` (against the ref if one was given) to confirm there
+   is something to review. If there is nothing to review, say so, suggest
+   re-running with a base ref (e.g. `/charlie:review main`), and stop.
 
 2. **Check Charlie is available** with `npx -y charlie-review help`. If that
    fails, tell the user to run `npm install -g charlie-review` (Node ≥ 18) and
